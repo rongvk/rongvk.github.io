@@ -1,0 +1,4 @@
+**er-agent: *
+Allow: /
+
+Sitemap: https://rongvk.github.io/sitemap.xml
